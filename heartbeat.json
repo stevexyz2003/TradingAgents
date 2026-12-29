@@ -3,11 +3,11 @@
   "attempt": 1,
   "commit": "202ac308f1207f1a9472511ecb7c3936cb2ab1ec",
   "decision_keys": [
-    "2026-12-25|AAPL",
-    "2026-12-25|MSFT",
-    "2026-12-25|NVDA"
+    "2026-12-28|AAPL",
+    "2026-12-28|MSFT",
+    "2026-12-28|NVDA"
   ],
-  "duration_s": 4.871611,
+  "duration_s": 4.052708,
   "exit_code": 0,
   "first_run": false,
   "gap_dates": [],
@@ -18,32 +18,32 @@
   "open_orders": 0,
   "release_state": "release-ok",
   "release_valid_until": "2027-01-21",
-  "started_at": "2026-12-28T15:30:04.649931+00:00",
+  "started_at": "2026-12-29T15:30:04.480886+00:00",
   "superseded": [],
   "tag": "ops-2026-11-03",
   "tickers": [
     {
       "action": "nothing-to-do",
-      "decision_key": "2026-12-25|AAPL",
+      "decision_key": "2026-12-28|AAPL",
       "exit": 0,
       "state": "skipped-hold",
       "ticker": "AAPL"
     },
     {
       "action": "nothing-to-do",
-      "decision_key": "2026-12-25|MSFT",
+      "decision_key": "2026-12-28|MSFT",
       "exit": 0,
-      "state": "within-tolerance",
+      "state": "skipped-hold",
       "ticker": "MSFT"
     },
     {
       "action": "nothing-to-do",
-      "decision_key": "2026-12-25|NVDA",
+      "decision_key": "2026-12-28|NVDA",
       "exit": 0,
       "state": "within-tolerance",
       "ticker": "NVDA"
     }
   ],
-  "ts": "2026-12-28T15:30:09.521542+00:00",
+  "ts": "2026-12-29T15:30:08.533594+00:00",
   "v": 1
 }
